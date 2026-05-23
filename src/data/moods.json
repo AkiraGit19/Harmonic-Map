@@ -1,0 +1,32 @@
+[
+  {
+    "id": "warm",
+    "name": "Warm / Safe",
+    "color": "#E6B17A",
+    "description": "nostálgico, seguro, emocional"
+  },
+  {
+    "id": "dreamy",
+    "name": "Dreamy / Floating",
+    "color": "#7FA7D8",
+    "description": "flotante, nocturno, ambient"
+  },
+  {
+    "id": "jazzy",
+    "name": "Jazzy / Sophisticated",
+    "color": "#8B7FD8",
+    "description": "neo soul, elegante, sofisticado"
+  },
+  {
+    "id": "sad",
+    "name": "Sad / Heartbreak",
+    "color": "#8E5A7A",
+    "description": "tristeza, cinematic, melancólico"
+  },
+  {
+    "id": "tension",
+    "name": "Tension / Movement",
+    "color": "#D88A7F",
+    "description": "tensión, movimiento, expectativa"
+  }
+]

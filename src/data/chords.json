@@ -1,0 +1,20 @@
+[
+  { "id": "Imaj7", "name": "Imaj7", "baseName": "Cmaj7", "family": "warm", "ring": 1, "notes": ["C3", "E3", "G3", "B3", "E4"] },
+  { "id": "ii7", "name": "ii7", "baseName": "Dm7", "family": "dreamy", "ring": 1, "notes": ["D3", "F3", "A3", "C4", "F4"] },
+  { "id": "iii7", "name": "iii7", "baseName": "Em7", "family": "dreamy", "ring": 1, "notes": ["E3", "G3", "B3", "D4", "G4"] },
+  { "id": "IVmaj7", "name": "IVmaj7", "baseName": "Fmaj7", "family": "warm", "ring": 1, "notes": ["F2", "C3", "E3", "A3", "C4"] },
+  { "id": "V7", "name": "V7", "baseName": "G7", "family": "warm", "ring": 1, "notes": ["G2", "D3", "F3", "B3", "D4"] },
+  { "id": "vi7", "name": "vi7", "baseName": "Am7", "family": "warm", "ring": 1, "notes": ["A2", "E3", "G3", "C4", "E4"] },
+  { "id": "viim7b5", "name": "viiø", "baseName": "Bm7b5", "family": "sad", "ring": 1, "notes": ["B2", "F3", "A3", "D4"] },
+
+  { "id": "ivm7", "name": "ivm7", "baseName": "Fm7", "family": "sad", "ring": 2, "notes": ["F2", "C3", "Eb3", "Ab3", "C4"] },
+  { "id": "bVIImaj7", "name": "bVIImaj7", "baseName": "Bbmaj7", "family": "epic", "ring": 2, "notes": ["Bb2", "F3", "A3", "D4", "F4"] },
+  { "id": "bVImaj7", "name": "bVImaj7", "baseName": "Abmaj7", "family": "epic", "ring": 2, "notes": ["Ab2", "Eb3", "G3", "C4", "Eb4"] },
+  { "id": "VI7", "name": "VI7", "baseName": "A7", "family": "tense", "ring": 2, "notes": ["A2", "E3", "G3", "C#4", "E4"] },
+  { "id": "III7", "name": "III7", "baseName": "E7", "family": "tense", "ring": 2, "notes": ["E2", "B2", "D3", "G#3", "B3"] },
+
+  { "id": "dim7", "name": "dim7", "baseName": "C#dim7", "family": "tense", "ring": 3, "notes": ["C#3", "E3", "G3", "Bb3"] },
+  { "id": "altered", "name": "V7alt", "baseName": "G7#9", "family": "tense", "ring": 3, "notes": ["G2", "F3", "B3", "Bb4"] },
+  { "id": "tritone", "name": "bIImaj7", "baseName": "Dbmaj7", "family": "dreamy", "ring": 3, "notes": ["Db3", "Ab3", "C4", "F4"] },
+  { "id": "bIIImaj7", "name": "bIIImaj7", "baseName": "Ebmaj7", "family": "epic", "ring": 3, "notes": ["Eb3", "Bb3", "D4", "G4"] }
+]

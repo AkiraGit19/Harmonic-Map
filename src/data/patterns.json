@@ -1,0 +1,8 @@
+[
+  { "id": "pop", "name": "Pop / Emotional", "chords": ["Imaj7", "V", "vi7", "IVmaj7"] },
+  { "id": "dreamy", "name": "Dreamy R&B", "chords": ["vi7", "IVmaj7", "Imaj7", "V"] },
+  { "id": "keshi", "name": "Keshi Style", "chords": ["IVmaj7", "V", "iii7", "vi7"] },
+  { "id": "neo_soul", "name": "Neo Soul", "chords": ["ii9", "V13", "Imaj7"] },
+  { "id": "heartbreak", "name": "Heartbreak Cadence", "chords": ["IVmaj7", "ivm7", "Imaj7"] },
+  { "id": "jazz", "name": "Jazz Turnaround", "chords": ["iii7", "VI7", "ii7", "V7", "Imaj7"] }
+]

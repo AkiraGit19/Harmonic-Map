@@ -1,0 +1,41 @@
+[
+  { "source": "Imaj7", "target": "V", "type": "movement", "weight": 0.8 },
+  { "source": "Imaj7", "target": "vi7", "type": "emotional", "weight": 0.9 },
+  { "source": "Imaj7", "target": "IVmaj7", "type": "emotional", "weight": 0.85 },
+  { "source": "Imaj7", "target": "#ivdim7", "type": "movement", "weight": 0.7 },
+  { "source": "Imaj7", "target": "Isus2", "type": "movement", "weight": 0.9 },
+  
+  { "source": "IVmaj7", "target": "Imaj7", "type": "resolution", "weight": 0.9 },
+  { "source": "IVmaj7", "target": "V", "type": "movement", "weight": 0.8 },
+  { "source": "IVmaj7", "target": "ivm7", "type": "modal_interchange", "weight": 0.95 },
+  { "source": "IVmaj7", "target": "iii7", "type": "emotional", "weight": 0.75 },
+  
+  { "source": "V", "target": "Imaj7", "type": "resolution", "weight": 0.95 },
+  { "source": "V", "target": "vi7", "type": "deceptive", "weight": 0.8 },
+  { "source": "V7", "target": "Imaj7", "type": "resolution", "weight": 0.95 },
+  
+  { "source": "vi7", "target": "IVmaj7", "type": "emotional", "weight": 0.9 },
+  { "source": "vi7", "target": "ii7", "type": "movement", "weight": 0.75 },
+  { "source": "vi7", "target": "Isus2", "type": "emotional", "weight": 0.8 },
+  
+  { "source": "ivm7", "target": "Imaj7", "type": "resolution", "weight": 0.9 },
+  { "source": "ivm7", "target": "bVIImaj7", "type": "movement", "weight": 0.8 },
+  
+  { "source": "ii7", "target": "V", "type": "movement", "weight": 0.85 },
+  { "source": "ii7", "target": "V7", "type": "movement", "weight": 0.9 },
+  
+  { "source": "ii9", "target": "V13", "type": "jazz", "weight": 0.95 },
+  { "source": "V13", "target": "Imaj7", "type": "resolution", "weight": 0.9 },
+  
+  { "source": "iii7", "target": "vi7", "type": "movement", "weight": 0.85 },
+  { "source": "iii7", "target": "VI7", "type": "tension", "weight": 0.8 },
+  
+  { "source": "VI7", "target": "ii7", "type": "resolution", "weight": 0.9 },
+  { "source": "III7", "target": "vi7", "type": "resolution", "weight": 0.9 },
+  
+  { "source": "#ivdim7", "target": "V", "type": "resolution", "weight": 0.95 },
+  { "source": "#ivdim7", "target": "Imaj7", "type": "resolution", "weight": 0.8 },
+  
+  { "source": "Isus2", "target": "Imaj7", "type": "resolution", "weight": 0.9 },
+  { "source": "Isus2", "target": "IVmaj7", "type": "movement", "weight": 0.85 }
+]

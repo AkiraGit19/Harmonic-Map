@@ -1,0 +1,38 @@
+[
+  {
+    "id": "prog_1",
+    "artist": "keshi",
+    "vibe": "Emotional Pop",
+    "chords": ["I", "V", "vi", "IV"]
+  },
+  {
+    "id": "prog_2",
+    "artist": "starfall",
+    "vibe": "Dreamy R&B",
+    "chords": ["vi", "IV", "I", "V"]
+  },
+  {
+    "id": "prog_3",
+    "artist": "Bixby",
+    "vibe": "Modern Indie",
+    "chords": ["IV", "V", "iii", "vi"]
+  },
+  {
+    "id": "prog_4",
+    "artist": "Joji",
+    "vibe": "Heartbreak",
+    "chords": ["IV", "iv", "I"]
+  },
+  {
+    "id": "prog_5",
+    "artist": "Daniel Caesar",
+    "vibe": "Warm Resolution",
+    "chords": ["ii", "V", "I"]
+  },
+  {
+    "id": "prog_6",
+    "artist": "wave to earth",
+    "vibe": "Simple Journey",
+    "chords": ["I", "vi", "ii", "V"]
+  }
+]
